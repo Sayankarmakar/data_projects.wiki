@@ -2,7 +2,6 @@ Welcome to the data_projects wiki!
 
 <html>
 <body>
-<hr>
 <h1>📚 Knowhow's of Bengal</h1>
 <p><strong>The Chatbot That Unravels the Essence of Bengal’s Cultural Heritage</strong></p>
 <p><img src="https://chatgpt.com/c/Art-and-Culture-of-West-Bengal-1068x712.jpg" alt="Bengal Culture"></p>
