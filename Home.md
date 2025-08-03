@@ -2,7 +2,6 @@ Welcome to the data_projects wiki!
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s a <strong>well-structured and detailed README</strong> for your project <strong>"Knowhow's of Bengal"</strong> so that anyone looking at the repo can easily understand the purpose, features, tools used, and how to run the chatbot.</p>
 <hr>
 <h1>📚 Knowhow's of Bengal</h1>
 <p><strong>The Chatbot That Unravels the Essence of Bengal’s Cultural Heritage</strong></p>
